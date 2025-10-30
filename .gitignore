@@ -1,0 +1,84 @@
+# ================================
+# 🚀 MertonRisk Project .gitignore
+# ================================
+
+# --- Environnements virtuels ---
+venv/
+.env/
+.venv/
+ENV/
+env/
+*.env
+
+# --- Fichiers temporaires et caches Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+*.tmp
+*.bak
+*.swp
+*.sqlite3
+
+# --- Fichiers temporaires Streamlit ---
+.streamlit/
+.streamlit/secrets.toml
+# Cache et fichiers générés par Streamlit
+.streamlit/config.toml
+.streamlit/config.yaml
+
+# --- Dossiers de configuration IDE / éditeur ---
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# --- Fichiers système (Windows / macOS) ---
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# --- Fichiers de build ou de sortie ---
+build/
+dist/
+*.egg-info/
+*.egg
+*.tar
+*.gz
+*.zip
+*.html
+*.pdf
+*.out
+
+
+.coverage
+.tox/
+pytest_cache/
+.cache/
+logs/
+tests/__pycache__/
+
+
+file/*.pdf
+file/*.tmp
+file/*.xlsx
+file/*.csv
+file/*.bak
+
+
+notebooks/
+outputs/
+reports/
+exports/
+generated/
+results/
+
+
+*.png~
+*.jpg~
+*.jpeg~
+*.svg~
+*.eps~
